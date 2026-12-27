@@ -4,6 +4,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
   </head>
   <title>Complexy Website</title>
   <style>
@@ -24,6 +27,7 @@
   <body>
     <h2>Complexy Website</h2>
     <div>Welcome! I do googology numbers stuff!</div>
+    <div>Using $$ \psi(\psi_I(0)) $$ ordinal.</div>
     <div>Create <span id="thing">the notation</span> analysis</div>
     <h3>Googology/Apeirology</h3>
     <div><a href="https://complexy-ether305.github.io/numbers-website.github.io/bccf.html">Complexy's Extensible BCCF (CxBCCF)</a></div>
@@ -31,10 +35,18 @@
     <div><a href="https://docs.google.com/spreadsheets/d/15hV4shckLPWlHLKG3rYLZiJgpR2uyXK9GHPjGtVVtjc/edit?usp=drivesdk">Powerful Analysis Paradise</a></div>
     <div><a href="https://docs.google.com/document/d/1zvG_T5Zj5w2-J6NPfdTC2N8xSG5v_0252-Gq72LHf_Q/edit?usp=drivesdk">BMS vs Hyper-E comparison</a></div>
     <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        renderMathInElement(document.body, {
+          delimiters: [
+            { left: "$$", right: "$$", display: true },
+            { left: "\\(", right: "\\)", display: false }
+          ]
+        });
+      });
       var current = 0;
-      var selected = Math.floor(Math.random()*21);
+      var selected = Math.floor(Math.random()*22);
       var list = ["Bashicu Matrix System","BMS v. Ordinal","BMS v. Stability","Fundamental Ordinal Sequence 12","FOS 12 v. Ordinal","BCCF","Beyond BMS","Beyond FOS 12","UNOCF","Y Sequence","Mutant Matrix System",
-                 "Matrix Systems","Projection","Array Notations","Strong Array Notation","PTO Ordinal","LLAH","cOCF","Ordinal Collapsing Functions","Stability","Breakology"];
+                 "Matrix Systems","Projection","Array Notations","Strong Array Notation","Extensible-E","PTO Ordinal","LLAH","cOCF","Ordinal Collapsing Functions","Stability","Breakology"];
       setInterval(_=>{
         current++;
         document.getElementById("thing").innerHTML = list[selected];
