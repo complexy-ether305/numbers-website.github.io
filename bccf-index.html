@@ -22,6 +22,9 @@
     h3 {
       font-size: 40px;
     }
+    wip {
+      color: #ffff00;
+    }
   </style>
   <title>BCCF - Index</title>
   <body>
@@ -111,6 +114,7 @@
     <div>$$ \theta(\theta_1(\Omega)) = \psi(\Omega_2^\Omega) = C(C(Z,C(Z,0))\cdot C(Z,0),0) $$</div>
     <div>$$ \theta(\theta_1(\theta_1(1))) = \psi(\Omega_2^{\psi_1(\Omega_2)}) = C(C(Z,C(Z,0))\cdot C(C(Z,C(Z,0)),C(Z,0)),0) $$</div>
     <div>$$ \theta(\Omega_2) = \psi(\Omega_2^{\Omega_2}) = C(C(Z,C(Z,0))^2,0) $$</div>
+    <wip>Work in progress<span id="wip"></span></wip>
     
     <script>
       document.addEventListener("DOMContentLoaded", () => {
@@ -121,6 +125,11 @@
           ]
         });
       });
+      var s = 0;
+      setInterval(_=>{
+        document.getElementById("wip").innerHTML = ".".repeat(s%4);
+        s++;
+      }, 500)
     </script>
   </body>
 </html>
