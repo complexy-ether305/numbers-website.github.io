@@ -13,7 +13,7 @@
       background: #000000;
       font-family: Audiowide, sans-serif;
       color: #ffffff;
-      text-align: center;
+      text-align: left;
       font-size: 20px;
     }
     h2 {
@@ -21,6 +21,9 @@
     }
     h3 {
       font-size: 40px;
+    }
+    h2, h3 {
+      text-align: center;
     }
     wip {
       color: #ffff00;
@@ -316,8 +319,8 @@
       document.addEventListener("DOMContentLoaded", () => {
         renderMathInElement(document.body, {
           delimiters: [
-            { left: "$$", right: "$$", display: true },
-            { left: "\\(", right: "\\)", display: false }
+            { left: "$$", right: "$$", display: false },
+            { left: "\\(", right: "\\)", display: true }
           ]
         });
       });
